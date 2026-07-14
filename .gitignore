@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+configs/sysadmin.db
+backup_data/
+logs/
+reports/*.md
+!reports/.gitkeep
